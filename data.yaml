@@ -1,0 +1,8 @@
+train: /content/drive/MyDrive/Colab Notebooks/data/train/images
+val: /content/drive/MyDrive/Colab Notebooks/data/val/images
+
+
+nc: 5
+names: ['Ambulance','Police','Fire','Army','Car']
+
+

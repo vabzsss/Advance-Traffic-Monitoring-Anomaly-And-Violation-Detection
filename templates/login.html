@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Login - SB Admin 2</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom styles -->
+    <link href="static/css/custom-styles.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(90deg, #4e73df, #224abe);
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .login-card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .login-image {
+            background: url('static/img/login-bg.jpg') center center / cover no-repeat;
+        }
+
+        .form-control {
+            border-radius: 50px;
+            padding: 0.75rem 1.5rem;
+        }
+
+        .btn-primary {
+            background-color: #4e73df;
+            border: none;
+            border-radius: 50px;
+            padding: 0.75rem 1.5rem;
+        }
+
+        .btn-primary:hover {
+            background-color: #3759c8;
+        }
+
+        .form-check-input {
+            width: 1.2rem;
+            height: 1.2rem;
+        }
+
+        .form-check-label {
+            margin-left: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card login-card">
+                    <div class="row g-0">
+
+                        <!-- Image Section -->
+                        <div class="col-lg-6 login-image"></div>
+
+                        <!-- Form Section -->
+                        <div class="col-lg-6">
+                            <div class="p-5">
+                                <div class="text-center mb-4">
+                                    <h1 class="h4 text-gray-900">Welcome Back!</h1>
+                                </div>
+                                <form class="user" action="" method="post" enctype="multipart/form-data">
+                                    <div class="mb-3">
+                                        <input type="email" class="form-control" id="exampleInputEmail" name="email" placeholder="Enter Email Address..." value="{{ email }}">
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="password" class="form-control" id="exampleInputPassword" name="password" placeholder="Password" value="{{ password }}" required>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="customCheck">
+                                        <label class="form-check-label" for="customCheck">Remember Me</label>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-block w-100">
+                                        Login
+                                    </button>
+                                    <div class="text-center text-danger mt-3">
+                                        {{ error }}
+                                    </div>
+                                </form>
+                                <hr>
+                                <div class="text-center">
+                                    <a href="forgot" class="small">Forgot Password?</a>
+                                </div>
+                                <div class="text-center">
+                                    <a href="register" class="small">Create an Account!</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
